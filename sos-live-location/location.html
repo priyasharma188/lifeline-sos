@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>live location</title>
+    <link rel="stylesheet" href="location.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><!----libery in js-->
+</head>
+<body>
+    <div class="sos-location">
+   <h1>Live location Sharing</h1>
+   <p>Your current location will be shared with emergency contacts.</p>
+   <button  class="live-location">Send SOS Location</button>
+   <p id="location"></p>
+    <fieldset class="Emergency-contact">
+        <legend>Emergency Contacts</legend>
+         <a href="tel:+91***" class="btn-contact">🚒 Fire Emergency</button></a>
+         <a href='tel:+91***' class="btn-contact">🚑 Ambulance</button></a>
+         <a href="tel:+91***" class="btn-contact">🚓 Police</button></a>
+    </fieldset>
+    <!---“Due to WhatsApp’s privacy and security policies,  not auto send the messages but user can be pre filled  manually send messages-->
+    <fieldset class="whatsapp-contacts">
+        <legend>whatsapp Emergency contact</legend>
+         <a href="https://wa.me/911234567890?text=SOS%20Emergency!%20Please%20help%20me%20immediately.%20My%20location%20will%20be%20shared." class="whatsapp-number">Father</a>
+         <a href="https://wa.me/911234567890?text=SOS%20Emergency!%20Please%20help%20me%20immediately.%20My%20location%20will%20be%20shared." class="whatsapp-number">Brother</a>
+         <a href="https://wa.me/917819030849?text=SOS%20Emergency!%20Please%20help%20me%20immediately.%20My%20location%20will%20be%20shared." class="whatsapp-number">Friend</a>
+   </fieldset>
+    <script src="location.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+body{
+    background: linear-gradient(to bottom,red,black);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.sos-location {
+    text-align: center;
+    margin: 70px auto;
+    font-family: Arial, sans-serif;
+}
+
+.live-location {
+    background-color: red;
+    color: white;
+    padding: 20px 40px;
+    font-size: 30px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+}
+
+.live-location:active {
+    transform: scale(0.95);
+}
+ .Emergency-contact{
+        gap:10px; 
+        margin-top: 60px; 
+        height: 100px;
+        width: 600px;
+        color:white;
+        font-size: 20px;
+ }
+ .btn-contact {
+  display: inline-block;
+  padding: 12px 25px;
+  margin: 5px 7px;
+  background-color: #eb7f7f;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+
+.btn-contact:hover {
+  background-color: #fcc6c6;
+}
+
+ .whatsapp-contacts{
+          gap:10px;
+          margin-top: 60px;
+          color:white;
+          font-size: 20px;
+ }
+ .whatsapp-number{
+    
+  display: inline-block;
+  padding: 12px 25px;
+  margin: 5px 7px;
+  background-color: #eb7f7f;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+ .whatsapp-number:hover{
+    background-color:  #fcc6c6;
+  
+ }

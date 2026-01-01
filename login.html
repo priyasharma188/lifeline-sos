@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+    <style>
+        body{
+            background: linear-gradient(to bottom, red,black);
+             display: flex;
+             justify-content: center;
+             margin-top: 50px;
+             color:black;
+             height: 100vh;
+}
+.login {
+    background: linear-gradient(to right, hsl(3, 89%, 62%),hsl(20, 75%, 69%));
+    width: 350px;
+    height: 430px;
+    padding: 20px;
+    border-radius: 30px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+  font-size:20px;
+  box-shadow: 0 15px 30px rgb(0,0,0,0.8);
+}
+input{
+     font-size: 16px;
+     border-width:  0px;
+     width: 100%;
+    height: 35px;
+    box-sizing: border-box; 
+}
+button{
+       width:100%;
+       padding:9px;
+       border:2px solid white;
+       background:rgb(50, 50, 194);
+        font-weight:bold;
+        cursor:pointer;
+        color:white;
+        margin-top: 50px;
+        border-radius: 7px;
+      text-align: center;
+      display: block;
+      margin: 50px auto;
+      
+    }
+    .registration-link{
+             display:block;
+             margin-top:10px;
+             text-align:center;
+             color:blue;
+             font-size: 17px;
+    }
+    button:hover{
+        background: rgb(40,40,170);
+        transform:scale(1.05);
+    }
+    input:focus{
+  outline: none;
+  border: 2px solid white;
+  box-shadow: 0 0 8px rgba(255,255,255,0.6);
+}
+@media (max-width: 600px){
+  .login {
+    width: 90%;
+
+  }
+}
+    </style>
+</head>
+<body>
+    <form class="login"> 
+        <h2>SOS Login Page</h2>
+    <label for="email">Username/Email id :</label>
+         <input type="Email"  id="email"> 
+      <br>
+      <br>
+         <label for="password">Password :</label>
+         <input type="password" id="password">
+      <br>
+         <button type="button" id="button">LOGIN</button>
+      <br>
+          <a href="registration.html" class="registration-link"> Create account</a>
+    </form>
+    <script>
+    
+    let button = document.querySelector('#button');
+
+button.addEventListener('click', (e) => {
+  e.preventDefault();
+  let username = document.querySelector('#email').value.trim();
+  let password = document.querySelector('#password').value.trim();
+  if (username !== '' && password !== '') {
+    window.location.href = '/sos-emergency-page/sos.html';
+  } else {
+    alert('Please fill all fields');
+  }
+});
+
+    </script>
+</body>
+</html>

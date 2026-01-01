@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up page</title>
+    <style>
+        body{
+            display: flex;
+             justify-content: center;
+             background :linear-gradient(to bottom,red ,black);
+             font-size: 20px;
+             margin-top: 55px;
+        }
+       .sign-up{
+            background: linear-gradient(to right,hsl(3, 89%, 62%),hsl(20, 75%, 69%));
+            width:350px;
+            min-height:100%;
+            padding:80px;
+            border-radius:20px ;
+            box-shadow:  0 15px 30px rgb(0,0,0,0.8); 
+        }
+        p{
+            margin-bottom:15px ;
+            text-align: center;
+        }
+        h1{
+            margin-bottom: 8px;
+            text-align: center;
+        }
+      #signup-button{
+        background-color: blue;
+        width:320px;
+        height:35px;
+        margin-top: 20px;
+        color:white;
+        border-radius: 5px;
+        font-size:16px;
+       border:2px solid white;
+        margin-bottom: 6px;
+       
+      }
+      #signup-button:hover{
+        background-color: rgb(73, 73, 215);
+         transform:scale(1.05);
+      }
+      input{
+     width: 100%;
+    height: 30px; 
+    border: none;
+    margin-bottom:15px;
+      }
+      input:focus{
+        outline: none;
+        border: 2px solid white;
+        box-shadow: 0 0 8px rgba(255,255,255,0.6);
+      }
+    /*divider code*/
+      .divider{
+        display: flex;
+        align-items: center;
+        text-align: center;
+        color: #666;
+        font-weight: bold;
+        margin-bottom: 25px;
+      }
+      .divider::before, .divider::after {
+        content:'';
+        flex:1;
+        border-bottom: 1px solid #e0e0e0;
+      }
+      .divider:not(:empty)::before{ margin-right: 15px; }
+      .divider:not(:empty)::after { margin-left: 15px; }
+      /*  checkbox  code*/
+       .checkcode{
+        gap:1px;
+        margin-top: 0px;
+       }
+       .checkcode input{
+           margin: 0;
+            width: 16px;
+            height: 16px;
+         }
+         .checkcode label{
+               margin: 0;
+                line-height: 1;
+         }
+       .button-group{
+        display: flex;
+        justify-content: space-between;
+       }
+     .social-btn{
+      width: 99px;
+      height: 30px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor:pointer;
+     }
+     .social-btn:hover{
+      background-color: #cfcbcb;
+      transform: scale(1.03);
+      border: none;
+     }
+     @media (max-width: 600px){
+  .sign-up {
+    width: 90%;
+
+  }
+}
+    </style>    
+</head>
+<body>
+    <form class="sign-up">
+         <h1>SOS Sign up</h1>
+        <p>Sign up to continue</p>
+         <label for="name">Name</label>
+         <input type="text" id="name">
+    <br>
+         <label for="email">Email</label>
+         <input type="email" id="email">
+      <br>
+          <label for="password">Password</label>
+          <input type="password" id="password">
+        <br>
+            <button type="submit" id="signup-button">Sign up</button>
+        <br>
+        <br>
+             <div class="checkcode">
+                  <input type="checkbox">
+                  <label>Remember me</label>
+               </div>
+        <br>
+        <div class="divider">
+            <span> ACCESS QUICKLY</span>
+          </div>
+            <div class="button-group">
+                <button class="social-btn">Google</button>
+                <button class="social-btn">LinkedIn</button>
+                <button class="social-btn">SSO</button>
+            </div>
+            <p class="footer-text">
+                Already have an account? <a href="login.html">Sign in</a>
+            </p>
+    </form>
+    <script>
+    let signupbutton = document.querySelector('#signup-button');
+
+      signupbutton.addEventListener('click', (e) => {
+         e.preventDefault(); // form submit ko rokega
+         let name = document.querySelector('#name').value.trim();
+         let email = document.querySelector('#email').value.trim();
+         let password = document.querySelector('#password').value.trim();
+
+  if (name !== '' && email !== '' && password !== '') {
+    localStorage.getItem('name',name);
+    localStorage.getItem('email',email);
+    localStorage.getItem('password',password);
+    window.location.href = '/sos-emergency-page/sos.html';
+  } else {
+    alert('Please fill all fields');
+  }
+})  
+      </script>
+</body>
+</html>
