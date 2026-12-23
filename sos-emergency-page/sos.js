@@ -7,6 +7,6 @@ let body =document.querySelector('body');
       });
 Cancel.addEventListener("click",() => {
     if(confirm('Are you sure you want to close this page?')){
-          window.location.href="/sos-Dashboard/dashboard.html";
+          window.location.href="../sos-Dashboard/dashboard.html";
          }
 });
