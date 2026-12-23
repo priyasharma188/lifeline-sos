@@ -21,7 +21,7 @@ function startTracking() {
         const lat = position.coords.latitude;//north-sourth;
         const lon = position.coords.longitude;//wast-west;
         const customMessage = `I needs help! My live location is`;
-        const mapLink = `https://www.google.com/maps?q= ${lat},${lon}`;
+        const mapLink = `https://www.google.com/maps?q=${lat},${lon}`;
        const fullMessage = ` ${customMessage} ${mapLink}`;
        const whatsappLink = `https://wa.me/?text=${encodeURIComponent(fullMessage)}`;
        window.open(whatsappLink , '_blank');
